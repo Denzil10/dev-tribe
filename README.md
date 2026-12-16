@@ -13,9 +13,13 @@ Let’s connect and make things happen! 🔥
   <li><a href="https://denzil10.github.io/" target="_blank">🌐 Website</a></li>
 </ul>
 
-### Next: the agent setup I actually run
-Skills, a browser controller and guard hooks for Claude Code and Codex, open and MIT licensed: <a href="https://github.com/Denzil10/agent-setup">agent-setup</a>. What I build and measure with it: <a href="https://denzil10.github.io/blog/">blog</a>.
+<!-- portfolio:start -->
+### Next: before your PR to a bigger project
+Check how often it merges pull requests from outside contributors. I counted every PR opened in 13 AI and eval repos over 30 days: nine merged under a quarter of the drive-by PRs they got, three merged over half. The numbers, and a script that checks any repo: <a href="https://denzil10.github.io/blog/drive-by-pr-merge-odds/">Most AI repos merge under a quarter of drive-by PRs. Check the number before you send one.</a>
 
+### The agent setup I actually run
+Skills, a browser controller and guard hooks for Claude Code and Codex, open and MIT licensed: <a href="https://github.com/Denzil10/agent-setup">agent-setup</a>. What I build and measure with it: <a href="https://denzil10.github.io/blog/">blog</a>.
+<!-- portfolio:end -->
 
 ---
 
