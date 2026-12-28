@@ -28,8 +28,8 @@ Skills, a browser controller and guard hooks for Claude Code and Codex, open and
 ### Easy Path: Directly on GitHub
 
 1. **Fork this repository** by clicking the **Fork** button.
-2. **Edit contributors.md** directly on GitHub:
-   - Navigate to the `contributors.md` file in your forked repository.
+2. **Edit contributor.md** directly on GitHub:
+   - Navigate to the `contributor.md` file in your forked repository.
    - Click the pencil icon to edit the file.
    - Add your name after the last contributor.
 3. **Commit changes**:
@@ -41,28 +41,24 @@ Skills, a browser controller and guard hooks for Claude Code and Codex, open and
 
 ---
 
-> **Support me:** Leave a review <a href="https://www.superprof.co.in/ir/33615137-04f85c" target="_blank" rel="noopener noreferrer">here</a>, this will be remind me to accept your Pull Request⭐!
-
----
-
 ### Advanced Path: Using Git
 
 1. **Fork this repository** by clicking the **Fork** button.
 2. **Clone your fork** to your local machine:
 
    ```bash
-   git clone https://github.com/denzil10/dev-tribe.git
+   git clone https://github.com/<your-username>/dev-tribe.git
    cd dev-tribe
    ```
 
-3. **Edit contributors.md**:
-   - Open the `contributors.md` file in a text editor.
+3. **Edit contributor.md**:
+   - Open the `contributor.md` file in a text editor.
    - Add your name after the last contributor.
 
 4. **Commit and push** your changes:
 
    ```bash
-   git add contributors.md
+   git add contributor.md
    git commit -m "Added my GitHub"
    git push origin main
    ```
@@ -70,8 +66,4 @@ Skills, a browser controller and guard hooks for Claude Code and Codex, open and
 5. **Open a Pull Request**:
    - Go to the original repository on GitHub.
    - Click on the **Pull Requests** tab and create a new Pull Request.
----
-
-> **Support me:** Leave a review <a href="https://www.superprof.co.in/ir/33615137-04f85c" target="_blank" rel="noopener noreferrer">here</a>, this will be remind me to accept your Pull Request⭐!
-
 ---
