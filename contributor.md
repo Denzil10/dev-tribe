@@ -32,3 +32,4 @@ Add your GitHub username at the end of the list.
 29. SVChougule
 30. TEJAS M S
 31. VaibhavNB
+32. kruthi B T
