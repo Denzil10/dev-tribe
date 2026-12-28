@@ -1,0 +1,648 @@
+{
+ "since": "2026-11-10",
+ "until": "2026-12-10",
+ "read": "2026-12-24",
+ "rows": [
+  {
+   "repo": "microsoft/PyRIT",
+   "stars": 5437,
+   "driveby_opened": 130,
+   "driveby_merged": 101,
+   "driveby_still_open": 4,
+   "median_h_to_merge": 125,
+   "median_h_to_maintainer": 87,
+   "driveby_never_touched": 3,
+   "opened": 725
+  },
+  {
+   "repo": "harry0703/MoneyPrinterTurbo",
+   "stars": 150509,
+   "driveby_opened": 49,
+   "driveby_merged": 32,
+   "driveby_still_open": 14,
+   "median_h_to_merge": 26,
+   "median_h_to_maintainer": 18,
+   "driveby_never_touched": 9,
+   "opened": 84
+  },
+  {
+   "repo": "MakazhanAlpamys/Soup",
+   "stars": 11349,
+   "driveby_opened": 45,
+   "driveby_merged": 29,
+   "driveby_still_open": 9,
+   "median_h_to_merge": 65,
+   "median_h_to_maintainer": 2,
+   "driveby_never_touched": 4,
+   "opened": 706
+  },
+  {
+   "repo": "comet-ml/opik",
+   "stars": 23697,
+   "driveby_opened": 55,
+   "driveby_merged": 35,
+   "driveby_still_open": 4,
+   "median_h_to_merge": 127,
+   "median_h_to_maintainer": 25,
+   "driveby_never_touched": 2,
+   "opened": 667
+  },
+  {
+   "repo": "UKGovernmentBEIS/inspect_ai",
+   "stars": 3621,
+   "driveby_opened": 127,
+   "driveby_merged": 74,
+   "driveby_still_open": 29,
+   "median_h_to_merge": 42,
+   "median_h_to_maintainer": 15,
+   "driveby_never_touched": 22,
+   "opened": 644
+  },
+  {
+   "repo": "Arize-ai/phoenix",
+   "stars": 12776,
+   "driveby_opened": 63,
+   "driveby_merged": 33,
+   "driveby_still_open": 12,
+   "median_h_to_merge": 77,
+   "median_h_to_maintainer": 66,
+   "driveby_never_touched": 19,
+   "opened": 501
+  },
+  {
+   "repo": "D4Vinci/Scrapling",
+   "stars": 110370,
+   "driveby_opened": 21,
+   "driveby_merged": 9,
+   "driveby_still_open": 0,
+   "median_h_to_merge": 412,
+   "median_h_to_maintainer": 394,
+   "driveby_never_touched": 3,
+   "opened": 23
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "stars": 110014,
+   "driveby_opened": 19,
+   "driveby_merged": 6,
+   "driveby_still_open": 12,
+   "median_h_to_merge": 85,
+   "median_h_to_maintainer": 33,
+   "driveby_never_touched": 16,
+   "opened": 202
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "stars": 29381,
+   "driveby_opened": 125,
+   "driveby_merged": 35,
+   "driveby_still_open": 31,
+   "median_h_to_merge": 37,
+   "median_h_to_maintainer": 17,
+   "driveby_never_touched": 82,
+   "opened": 834
+  },
+  {
+   "repo": "dataelement/bisheng",
+   "stars": 12692,
+   "driveby_opened": 12,
+   "driveby_merged": 3,
+   "driveby_still_open": 7,
+   "median_h_to_merge": 14,
+   "median_h_to_maintainer": 86,
+   "driveby_never_touched": 10,
+   "opened": 278
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "stars": 28772,
+   "driveby_opened": 115,
+   "driveby_merged": 26,
+   "driveby_still_open": 80,
+   "median_h_to_merge": 348,
+   "median_h_to_maintainer": 307,
+   "driveby_never_touched": 81,
+   "opened": 720
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "stars": 20444,
+   "driveby_opened": 126,
+   "driveby_merged": 24,
+   "driveby_still_open": 90,
+   "median_h_to_merge": 195,
+   "median_h_to_maintainer": 181,
+   "driveby_never_touched": 96,
+   "opened": 348
+  },
+  {
+   "repo": "unclecode/crawl4ai",
+   "stars": 89350,
+   "driveby_opened": 46,
+   "driveby_merged": 8,
+   "driveby_still_open": 33,
+   "median_h_to_merge": 358,
+   "median_h_to_maintainer": 358,
+   "driveby_never_touched": 36,
+   "opened": 133
+  },
+  {
+   "repo": "OpenHands/OpenHands",
+   "stars": 96191,
+   "driveby_opened": 87,
+   "driveby_merged": 15,
+   "driveby_still_open": 60,
+   "median_h_to_merge": 123,
+   "median_h_to_maintainer": 92,
+   "driveby_never_touched": 21,
+   "opened": 717
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "stars": 12856,
+   "driveby_opened": 64,
+   "driveby_merged": 9,
+   "driveby_still_open": 50,
+   "median_h_to_merge": 141,
+   "median_h_to_maintainer": 37,
+   "driveby_never_touched": 46,
+   "opened": 110
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "stars": 123184,
+   "driveby_opened": 37,
+   "driveby_merged": 5,
+   "driveby_still_open": 29,
+   "median_h_to_merge": 432,
+   "median_h_to_maintainer": 294,
+   "driveby_never_touched": 35,
+   "opened": 84
+  },
+  {
+   "repo": "simonw/llm",
+   "stars": 12983,
+   "driveby_opened": 69,
+   "driveby_merged": 8,
+   "driveby_still_open": 59,
+   "median_h_to_merge": 88,
+   "median_h_to_maintainer": 84,
+   "driveby_never_touched": 62,
+   "opened": 131
+  },
+  {
+   "repo": "traceloop/openllmetry",
+   "stars": 7592,
+   "driveby_opened": 39,
+   "driveby_merged": 4,
+   "driveby_still_open": 26,
+   "median_h_to_merge": 162,
+   "median_h_to_maintainer": 231,
+   "driveby_never_touched": 28,
+   "opened": 119
+  },
+  {
+   "repo": "google-gemini/gemini-cli",
+   "stars": 110207,
+   "driveby_opened": 120,
+   "driveby_merged": 8,
+   "driveby_still_open": 14,
+   "median_h_to_merge": 69,
+   "median_h_to_maintainer": 9,
+   "driveby_never_touched": 112,
+   "opened": 299
+  },
+  {
+   "repo": "rtk-ai/rtk",
+   "stars": 90921,
+   "driveby_opened": 75,
+   "driveby_merged": 5,
+   "driveby_still_open": 61,
+   "median_h_to_merge": 248,
+   "median_h_to_maintainer": 158,
+   "driveby_never_touched": 57,
+   "opened": 275
+  },
+  {
+   "repo": "huggingface/smolagents",
+   "stars": 30960,
+   "driveby_opened": 65,
+   "driveby_merged": 4,
+   "driveby_still_open": 0,
+   "median_h_to_merge": 15,
+   "median_h_to_maintainer": 339,
+   "driveby_never_touched": 10,
+   "opened": 179
+  },
+  {
+   "repo": "bentoml/BentoML",
+   "stars": 8993,
+   "driveby_opened": 19,
+   "driveby_merged": 1,
+   "driveby_still_open": 17,
+   "median_h_to_merge": 166,
+   "median_h_to_maintainer": 166,
+   "driveby_never_touched": 18,
+   "opened": 52
+  },
+  {
+   "repo": "ollama/ollama",
+   "stars": 191190,
+   "driveby_opened": 285,
+   "driveby_merged": 10,
+   "driveby_still_open": 249,
+   "median_h_to_merge": 79,
+   "median_h_to_maintainer": 11,
+   "driveby_never_touched": 272,
+   "opened": 497
+  },
+  {
+   "repo": "Netflix/metaflow",
+   "stars": 10420,
+   "driveby_opened": 29,
+   "driveby_merged": 1,
+   "driveby_still_open": 25,
+   "median_h_to_merge": 524,
+   "median_h_to_maintainer": 523,
+   "driveby_never_touched": 28,
+   "opened": 43
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "stars": 223403,
+   "driveby_opened": 102,
+   "driveby_merged": 3,
+   "driveby_still_open": 87,
+   "median_h_to_merge": 4,
+   "median_h_to_maintainer": 66,
+   "driveby_never_touched": 100,
+   "opened": 589
+  },
+  {
+   "repo": "langchain-ai/langchain",
+   "stars": 151141,
+   "driveby_opened": 108,
+   "driveby_merged": 3,
+   "driveby_still_open": 7,
+   "median_h_to_merge": 576,
+   "median_h_to_maintainer": 46,
+   "driveby_never_touched": 105,
+   "opened": 439
+  },
+  {
+   "repo": "modelcontextprotocol/typescript-sdk",
+   "stars": 13972,
+   "driveby_opened": 74,
+   "driveby_merged": 1,
+   "driveby_still_open": 52,
+   "median_h_to_merge": 636,
+   "median_h_to_maintainer": 451,
+   "driveby_never_touched": 57,
+   "opened": 88
+  },
+  {
+   "repo": "run-llama/llama_index",
+   "stars": 53378,
+   "driveby_opened": 232,
+   "driveby_merged": 3,
+   "driveby_still_open": 170,
+   "median_h_to_merge": 1,
+   "median_h_to_maintainer": 0,
+   "driveby_never_touched": 229,
+   "opened": 577
+  },
+  {
+   "repo": "browser-use/browser-use",
+   "stars": 124201,
+   "driveby_opened": 111,
+   "driveby_merged": 1,
+   "driveby_still_open": 95,
+   "median_h_to_merge": 71,
+   "median_h_to_maintainer": 6,
+   "driveby_never_touched": 107,
+   "opened": 257
+  },
+  {
+   "repo": "vibrantlabsai/ragas",
+   "stars": 16675,
+   "driveby_opened": 71,
+   "driveby_merged": 0,
+   "driveby_still_open": 65,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": null,
+   "driveby_never_touched": 71,
+   "opened": 103
+  }
+ ],
+ "land_by_hand": [
+  {
+   "repo": "0xPlaygrounds/rig",
+   "stars": 9530,
+   "driveby_opened": 21,
+   "driveby_merged": 0,
+   "driveby_still_open": 7,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": 414,
+   "driveby_never_touched": 7,
+   "opened": 420,
+   "examples": [
+    3592,
+    3578,
+    3573
+   ]
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "stars": 218758,
+   "driveby_opened": 56,
+   "driveby_merged": 7,
+   "driveby_still_open": 41,
+   "median_h_to_merge": 343,
+   "median_h_to_maintainer": 231,
+   "driveby_never_touched": 47,
+   "opened": 134,
+   "examples": [
+    1499,
+    1483,
+    1471
+   ]
+  },
+  {
+   "repo": "Ebony-Vinyl/dsh-our-free-model",
+   "stars": 101244,
+   "driveby_opened": 39,
+   "driveby_merged": 7,
+   "driveby_still_open": 4,
+   "median_h_to_merge": 58,
+   "median_h_to_maintainer": 87,
+   "driveby_never_touched": 12,
+   "opened": 185,
+   "examples": [
+    935,
+    934,
+    928
+   ]
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "stars": 164313,
+   "driveby_opened": 102,
+   "driveby_merged": 0,
+   "driveby_still_open": 42,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": 26,
+   "driveby_never_touched": 54,
+   "opened": 576,
+   "examples": [
+    5998,
+    5969,
+    5966
+   ]
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "stars": 128422,
+   "driveby_opened": 38,
+   "driveby_merged": 0,
+   "driveby_still_open": 28,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": 10,
+   "driveby_never_touched": 26,
+   "opened": 108,
+   "examples": [
+    1547,
+    1541,
+    1538
+   ]
+  },
+  {
+   "repo": "Leonxlnx/taste-skill",
+   "stars": 132832,
+   "driveby_opened": 15,
+   "driveby_merged": 3,
+   "driveby_still_open": 2,
+   "median_h_to_merge": 279,
+   "median_h_to_maintainer": 251,
+   "driveby_never_touched": 6,
+   "opened": 28,
+   "examples": [
+    240,
+    226,
+    225
+   ]
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "stars": 327387,
+   "driveby_opened": 82,
+   "driveby_merged": 25,
+   "driveby_still_open": 16,
+   "median_h_to_merge": 335,
+   "median_h_to_maintainer": 280,
+   "driveby_never_touched": 8,
+   "opened": 283,
+   "examples": [
+    4258,
+    4241,
+    4236
+   ]
+  },
+  {
+   "repo": "farion1231/cc-switch",
+   "stars": 163498,
+   "driveby_opened": 172,
+   "driveby_merged": 68,
+   "driveby_still_open": 36,
+   "median_h_to_merge": 26,
+   "median_h_to_maintainer": 3,
+   "driveby_never_touched": 14,
+   "opened": 497,
+   "examples": [
+    10168,
+    10039,
+    9706
+   ]
+  },
+  {
+   "repo": "garrytan/gstack",
+   "stars": 145533,
+   "driveby_opened": 38,
+   "driveby_merged": 0,
+   "driveby_still_open": 0,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": null,
+   "driveby_never_touched": 38,
+   "opened": 824,
+   "examples": [
+    4500,
+    4411,
+    4326
+   ]
+  },
+  {
+   "repo": "rocketride-org/rocketride-server",
+   "stars": 19804,
+   "driveby_opened": 28,
+   "driveby_merged": 1,
+   "driveby_still_open": 26,
+   "median_h_to_merge": 11,
+   "median_h_to_maintainer": 335,
+   "driveby_never_touched": 22,
+   "opened": 892,
+   "examples": [
+    3481,
+    3477,
+    3476
+   ]
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "stars": 85051,
+   "driveby_opened": 35,
+   "driveby_merged": 20,
+   "driveby_still_open": 11,
+   "median_h_to_merge": 23,
+   "median_h_to_maintainer": 17,
+   "driveby_never_touched": 13,
+   "opened": 280,
+   "examples": [
+    5171,
+    5122,
+    5109
+   ]
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "stars": 113656,
+   "driveby_opened": 36,
+   "driveby_merged": 19,
+   "driveby_still_open": 5,
+   "median_h_to_merge": 122,
+   "median_h_to_maintainer": 23,
+   "driveby_never_touched": 11,
+   "opened": 315,
+   "examples": [
+    1395,
+    1388,
+    1385
+   ]
+  }
+ ],
+ "no_pr_merged": [
+  {
+   "repo": "Portkey-AI/gateway",
+   "stars": 13554,
+   "driveby_opened": 35,
+   "driveby_merged": 0,
+   "driveby_still_open": 35,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": null,
+   "driveby_never_touched": 35,
+   "opened": 38
+  },
+  {
+   "repo": "TauricResearch/TradingAgents",
+   "stars": 127163,
+   "driveby_opened": 50,
+   "driveby_merged": 0,
+   "driveby_still_open": 20,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": 126,
+   "driveby_never_touched": 46,
+   "opened": 67
+  }
+ ],
+ "under_10_drive_bys": [
+  {
+   "repo": "ComposioHQ/composio",
+   "stars": 31729,
+   "driveby_opened": 9,
+   "driveby_merged": 4,
+   "driveby_still_open": 3,
+   "median_h_to_merge": 35,
+   "median_h_to_maintainer": 63,
+   "driveby_never_touched": 3,
+   "opened": 402
+  },
+  {
+   "repo": "Snailclimb/JavaGuide",
+   "stars": 159970,
+   "driveby_opened": 6,
+   "driveby_merged": 5,
+   "driveby_still_open": 0,
+   "median_h_to_merge": 94,
+   "median_h_to_maintainer": 77,
+   "driveby_never_touched": 1,
+   "opened": 9
+  },
+  {
+   "repo": "TransformerOptimus/SuperAGI",
+   "stars": 17760,
+   "driveby_opened": 2,
+   "driveby_merged": 0,
+   "driveby_still_open": 2,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": null,
+   "driveby_never_touched": 2,
+   "opened": 2
+  },
+  {
+   "repo": "bentoml/OpenLLM",
+   "stars": 12638,
+   "driveby_opened": 2,
+   "driveby_merged": 0,
+   "driveby_still_open": 2,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": null,
+   "driveby_never_touched": 2,
+   "opened": 2
+  },
+  {
+   "repo": "clearml/clearml",
+   "stars": 6988,
+   "driveby_opened": 5,
+   "driveby_merged": 2,
+   "driveby_still_open": 2,
+   "median_h_to_merge": 75,
+   "median_h_to_maintainer": null,
+   "driveby_never_touched": 5,
+   "opened": 23
+  },
+  {
+   "repo": "katanemo/plano",
+   "stars": 7157,
+   "driveby_opened": 5,
+   "driveby_merged": 1,
+   "driveby_still_open": 4,
+   "median_h_to_merge": 54,
+   "median_h_to_maintainer": 3,
+   "driveby_never_touched": 4,
+   "opened": 10
+  }
+ ],
+ "over_search_cap": [
+  "BerriAI/litellm",
+  "NousResearch/hermes-agent",
+  "Significant-Gravitas/AutoGPT",
+  "career-ops-hq/career-ops",
+  "cheaper-inference/OmniRoute",
+  "heygen-com/hyperframes",
+  "huggingface/transformers",
+  "infiniflow/ragflow",
+  "koala73/worldmonitor",
+  "langfuse/langfuse",
+  "langgenius/dify",
+  "lobehub/lobehub",
+  "morluto/rea",
+  "n8n-io/n8n",
+  "paperclipai/paperclip",
+  "pydantic/pydantic-ai",
+  "stablyai/orca",
+  "thedotmack/claude-mem",
+  "vllm-project/vllm"
+ ],
+ "no_prs": [
+  "deepseek-ai/deepseek-harness",
+  "raga-ai-hub/RagaAI-Catalyst"
+ ]
+}

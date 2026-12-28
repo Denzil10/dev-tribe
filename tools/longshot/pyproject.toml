@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "longshot"
+version = "0.1.0"
+description = "The odds that a GitHub repo merges a pull request from a stranger"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Denzil Nelson"}]
+keywords = ["github", "pull-requests", "open-source", "first-contributions", "cli"]
+
+[project.urls]
+"Write-up" = "https://denzil10.github.io/blog/drive-by-pr-merge-odds/"
+
+[project.scripts]
+longshot = "longshot:main"
+
+[tool.setuptools]
+py-modules = ["longshot"]
