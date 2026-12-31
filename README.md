@@ -17,7 +17,7 @@ Let’s connect and make things happen! 🔥
 ### Next: before your PR to a bigger project
 Check how often it merges pull requests from outside contributors. <a href="https://github.com/Denzil10/dev-tribe/tree/main/tools/longshot#merge-odds-for-popular-ai-repos">This table</a> has the count for 30 popular AI repos over a month: most merged under a quarter of the PRs strangers sent. How I count, and a script that checks any repo: <a href="https://denzil10.github.io/blog/drive-by-pr-merge-odds/">Most AI repos merge under a quarter of drive-by PRs. Check the number before you send one.</a> (the script is in this repo: <a href="tools/longshot">tools/longshot</a>)
 
-Examples of small pull requests that got merged: 18 pull requests merged into 6 open-source AI projects since 17 Dec 2026, including Microsoft&#x27;s PyRIT and AWS Labs&#x27; CLI Agent Orchestrator. <a href="https://denzil10.github.io/#contributions">What each one fixed</a>.
+Examples of small pull requests that got merged, all mine: 18 pull requests merged into 6 open-source AI projects since 17 Dec 2026, including Microsoft&#x27;s PyRIT and AWS Labs&#x27; CLI Agent Orchestrator. <a href="https://denzil10.github.io/#contributions">What each one fixed</a>.
 
 ### The agent setup I actually run
 Skills, a browser controller and guard hooks for Claude Code and Codex, open and MIT licensed: <a href="https://github.com/Denzil10/agent-setup">agent-setup</a>. If you use a Claude Code deny rule to protect a file, <a href="https://github.com/Denzil10/fabbench/tree/main/sidedoor">sidedoor</a> shows which commands still read it. What I build and measure with it: <a href="https://denzil10.github.io/blog/">blog</a>.
