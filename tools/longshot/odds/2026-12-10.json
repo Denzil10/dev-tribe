@@ -332,6 +332,17 @@
    "median_h_to_maintainer": null,
    "driveby_never_touched": 71,
    "opened": 103
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "stars": 128422,
+   "driveby_opened": 38,
+   "driveby_merged": 0,
+   "driveby_still_open": 28,
+   "median_h_to_merge": null,
+   "median_h_to_maintainer": 10,
+   "driveby_never_touched": 26,
+   "opened": 108
   }
  ],
  "land_by_hand": [
@@ -400,22 +411,6 @@
    ]
   },
   {
-   "repo": "JuliusBrussee/caveman",
-   "stars": 128422,
-   "driveby_opened": 38,
-   "driveby_merged": 0,
-   "driveby_still_open": 28,
-   "median_h_to_merge": null,
-   "median_h_to_maintainer": 10,
-   "driveby_never_touched": 26,
-   "opened": 108,
-   "examples": [
-    1547,
-    1541,
-    1538
-   ]
-  },
-  {
    "repo": "Leonxlnx/taste-skill",
    "stars": 132832,
    "driveby_opened": 15,
@@ -458,7 +453,7 @@
    "driveby_never_touched": 14,
    "opened": 497,
    "examples": [
-    10168,
+    10062,
     10039,
     9706
    ]
@@ -644,5 +639,11 @@
  "no_prs": [
   "deepseek-ai/deepseek-harness",
   "raga-ai-hub/RagaAI-Catalyst"
+ ],
+ "corrections": [
+  {
+   "date": "2027-01-02",
+   "text": "caveman moved from the by-hand list into the table: its maintainer cherry-picked the three PRs listed here into [#1529](https://github.com/JuliusBrussee/caveman/pull/1529), which is still open, and only one other ([#1517](https://github.com/JuliusBrussee/caveman/pull/1517)) has landed. For cc-switch, #10168 was a wrong example (the maintainer chose a different fix); #10062 replaces it."
+  }
  ]
 }

@@ -24,7 +24,7 @@ comet-ml/opik: 36 of 58 drive-by PRs merged (62%), 5 still open, 2 never touched
 ## Merge odds for popular AI repos
 
 <!-- odds:start -->
-Drive-by PRs opened 10 November to 10 December 2026, read on 24 December. Of the 30 repos with a usable rate, **6 merged at least half, 4 merged a quarter to a half, and 20 merged under a quarter**.
+Drive-by PRs opened 10 November to 10 December 2026, read on 24 December. Of the 31 repos with a usable rate, **6 merged at least half, 4 merged a quarter to a half, and 21 merged under a quarter**.
 
 | Repo | Stars | Drive-by PRs merged | Rate | Still open | No reply yet |
 |---|---|---|---|---|---|
@@ -58,19 +58,19 @@ Drive-by PRs opened 10 November to 10 December 2026, read on 24 December. Of the
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53k | 3 of 232 | 1% | 170 | 229 |
 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124k | 1 of 111 | 1% | 95 | 107 |
 | [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 17k | 0 of 71 | 0% | 65 | 71 |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 128k | 0 of 38 | 0% | 28 | 26 |
 
 *No reply yet: PRs with no comment or review from a maintainer or past contributor. In OpenHands most first replies come from the project's own bot account.*
 
-**No rate, because they also land outside work without the merge button (12).** These maintainers cherry-pick, port or rebuild some outside changes, often with credit, and close the PR. GitHub calls those PRs unmerged, so its count is only a floor. Each repo has at least 3 outside PRs whose closing comment says so (three linked); a repo with one or two stays in the table above. Some linked PRs are by authors with more than two PRs in the window, who are not in the drive-by counts.
+**No rate, because they also land outside work without the merge button (11).** These maintainers cherry-pick, port or rebuild some outside changes, often with credit, and close the PR. GitHub calls those PRs unmerged, so its count is only a floor. Each repo has at least 3 outside PRs whose closing comment says so (three linked); a repo with one or two stays in the table above. Some linked PRs are by authors with more than two PRs in the window, who are not in the drive-by counts.
 
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig), at least 0 of 21: [#3592](https://github.com/0xPlaygrounds/rig/pull/3592), [#3578](https://github.com/0xPlaygrounds/rig/pull/3578), [#3573](https://github.com/0xPlaygrounds/rig/pull/3573)
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), at least 7 of 56: [#1499](https://github.com/DietrichGebert/ponytail/pull/1499), [#1483](https://github.com/DietrichGebert/ponytail/pull/1483), [#1471](https://github.com/DietrichGebert/ponytail/pull/1471)
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), at least 7 of 39: [#935](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/935), [#934](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/934), [#928](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/928)
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), at least 0 of 102: [#5998](https://github.com/Graphify-Labs/graphify/pull/5998), [#5969](https://github.com/Graphify-Labs/graphify/pull/5969), [#5966](https://github.com/Graphify-Labs/graphify/pull/5966)
-- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman), at least 0 of 38: [#1547](https://github.com/JuliusBrussee/caveman/pull/1547), [#1541](https://github.com/JuliusBrussee/caveman/pull/1541), [#1538](https://github.com/JuliusBrussee/caveman/pull/1538)
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), at least 3 of 15: [#240](https://github.com/Leonxlnx/taste-skill/pull/240), [#226](https://github.com/Leonxlnx/taste-skill/pull/226), [#225](https://github.com/Leonxlnx/taste-skill/pull/225)
 - [affaan-m/ECC](https://github.com/affaan-m/ECC), at least 25 of 82: [#4258](https://github.com/affaan-m/ECC/pull/4258), [#4241](https://github.com/affaan-m/ECC/pull/4241), [#4236](https://github.com/affaan-m/ECC/pull/4236)
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch), at least 68 of 172: [#10168](https://github.com/farion1231/cc-switch/pull/10168), [#10039](https://github.com/farion1231/cc-switch/pull/10039), [#9706](https://github.com/farion1231/cc-switch/pull/9706)
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch), at least 68 of 172: [#10062](https://github.com/farion1231/cc-switch/pull/10062), [#10039](https://github.com/farion1231/cc-switch/pull/10039), [#9706](https://github.com/farion1231/cc-switch/pull/9706)
 - [garrytan/gstack](https://github.com/garrytan/gstack), at least 0 of 38: [#4500](https://github.com/garrytan/gstack/pull/4500), [#4411](https://github.com/garrytan/gstack/pull/4411), [#4326](https://github.com/garrytan/gstack/pull/4326)
 - [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server), at least 1 of 28: [#3481](https://github.com/rocketride-org/rocketride-server/pull/3481), [#3477](https://github.com/rocketride-org/rocketride-server/pull/3477), [#3476](https://github.com/rocketride-org/rocketride-server/pull/3476)
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo), at least 20 of 35: [#5171](https://github.com/ruvnet/ruflo/pull/5171), [#5122](https://github.com/ruvnet/ruflo/pull/5122), [#5109](https://github.com/ruvnet/ruflo/pull/5109)
@@ -88,7 +88,9 @@ The rule was fixed before any merge count was read: for each of the GitHub topic
 
 </details>
 
-Every count is in [`odds/2026-12-10.json`](odds/2026-12-10.json). A low rate is not a verdict on the maintainers: 11 of these 30 repos got more than 100 drive-by PRs in the month. It is one month, and a PR landed by hand without a comment saying so still counts as unmerged here. I have open PRs of my own in PyRIT, promptfoo and llama_index.
+Every count is in [`odds/2026-12-10.json`](odds/2026-12-10.json). A low rate is not a verdict on the maintainers: 11 of these 31 repos got more than 100 drive-by PRs in the month. It is one month, and a PR landed by hand without a comment saying so still counts as unmerged here. I have sent PRs of my own to PyRIT, promptfoo and llama_index.
+
+*Corrected 2 January 2027: caveman moved from the by-hand list into the table: its maintainer cherry-picked the three PRs listed here into [#1529](https://github.com/JuliusBrussee/caveman/pull/1529), which is still open, and only one other ([#1517](https://github.com/JuliusBrussee/caveman/pull/1517)) has landed. For cc-switch, #10168 was a wrong example (the maintainer chose a different fix); #10062 replaces it.*
 <!-- odds:end -->
 
 ## Run it
@@ -114,6 +116,23 @@ python3 longshot.py <owner/repo> [<owner/repo> ...]
 | `--days` | 30 | length of the window of PRs to count |
 | `--settle` | 14 | days a PR gets to merge before it counts as not merged; the window ends this many days ago |
 | `--json` | off | one JSON object per repo, with every count |
+| `--closed N` | off | also list the N newest outside PRs that were closed without the merge button and got an answer, with that answer |
+
+### When the rate says 0%
+
+Some maintainers land a stranger's change by hand and close the PR, and GitHub counts that as unmerged. `--closed` shows what they said, so you can tell a no from a quiet yes:
+
+```console
+$ longshot garrytan/gstack --days 7 --closed 4
+garrytan/gstack: 0 of 13 drive-by PRs merged (0%), 1 still open, 13 never touched by a maintainer; median n/a to merge, n/a to first maintainer touch
+  -> longshot: open an issue with a repro first
+  closed without the merge button: the newest 4 with an answer (2 without one skipped)
+  [...]
+  https://github.com/garrytan/gstack/pull/5578  test(browse): clean up the read-only fixture when an assertion fails
+      capy-ai: Thanks again for the reference fix on #5541, @aphasiadev! The independent rebuild from #5603 (`8ba91071`, crediting @grtninja and @aphasiadev) is now both **merged on `main`** and **released on `stable` in `v1.113.0.0`**, so closing this reference PR cleanly.
+```
+
+*Run on 2 January 2027, PRs opened 12 to 19 December; the first three of the four are cut here.* The rate and the verdict do not change: longshot prints the answers and leaves the reading to you. "Adopted in #12" can also mean #12 is still open, which is a mistake [the table above](#merge-odds-for-popular-ai-repos) made once. It looks at the newest 200 closed PRs at most, and a bot's comment counts only if that bot closed the PR.
 
 ## What it counts
 
@@ -123,7 +142,7 @@ python3 longshot.py <owner/repo> [<owner/repo> ...]
 - **First maintainer touch**: the first comment or review by someone other than the author who is an owner, member, collaborator or past contributor.
 - **Verdict**: at least half merged and a median first touch inside four days, "good odds"; under a quarter, "longshot": open an issue with a repro instead, which a maintainer can use without reviewing your code.
 
-**Check a low rate by hand.** Some repos cherry-pick or rebuild outside changes, credit the author and close the PR. GitHub reports those PRs as unmerged, and longshot counts what GitHub reports. Read the last comment on a few closed PRs before you believe a 0%. The median first touch covers only PRs that got one, so read it next to the never-touched count.
+**Check a low rate by hand.** Some repos cherry-pick or rebuild outside changes, credit the author and close the PR. GitHub reports those PRs as unmerged, and longshot counts what GitHub reports. Read the last comment on a few closed PRs (`--closed 10`) before you believe a 0%. The median first touch covers only PRs that got one, so read it next to the never-touched count.
 
 Other limits: GitHub search returns at most 1,000 results, so a busy repo's count covers the first 1,000 PRs the search returned (longshot says so; shorten `--days`). One month is a small sample. A regular who sent only two PRs that month counts as a drive-by. And a merge rate says nothing about whether one particular issue wants an outside fix: read the issue to its last comment.
 

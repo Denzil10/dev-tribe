@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "longshot"
-version = "0.1.0"
+version = "0.2.0"
 description = "The odds that a GitHub repo merges a pull request from a stranger"
 readme = "README.md"
 requires-python = ">=3.9"
