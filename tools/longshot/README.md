@@ -90,7 +90,7 @@ The rule was fixed before any merge count was read: for each of the GitHub topic
 
 Every count is in [`odds/2026-12-10.json`](odds/2026-12-10.json). A low rate is not a verdict on the maintainers: 11 of these 31 repos got more than 100 drive-by PRs in the month. It is one month, and a PR landed by hand without a comment saying so still counts as unmerged here. I have sent PRs of my own to PyRIT, promptfoo and llama_index.
 
-*Corrected 2 January 2027: caveman moved from the by-hand list into the table: its maintainer cherry-picked the three PRs listed here into [#1529](https://github.com/JuliusBrussee/caveman/pull/1529), which is still open, and only one other ([#1517](https://github.com/JuliusBrussee/caveman/pull/1517)) has landed. For cc-switch, #10168 was a wrong example (the maintainer chose a different fix); #10062 replaces it.*
+*Corrected 2 January 2027: caveman moved from the by-hand list into the table: its maintainer cherry-picked the three PRs this page had linked into [#1529](https://github.com/JuliusBrussee/caveman/pull/1529), which is still open; one more outside PR from the month ([#1517](https://github.com/JuliusBrussee/caveman/pull/1517)) did land, which is below the three this list asks for. For cc-switch, #10168 was a wrong example (the maintainer chose a different fix); #10062 replaces it.*
 <!-- odds:end -->
 
 ## Run it

@@ -643,7 +643,7 @@
  "corrections": [
   {
    "date": "2027-01-02",
-   "text": "caveman moved from the by-hand list into the table: its maintainer cherry-picked the three PRs listed here into [#1529](https://github.com/JuliusBrussee/caveman/pull/1529), which is still open, and only one other ([#1517](https://github.com/JuliusBrussee/caveman/pull/1517)) has landed. For cc-switch, #10168 was a wrong example (the maintainer chose a different fix); #10062 replaces it."
+   "text": "caveman moved from the by-hand list into the table: its maintainer cherry-picked the three PRs this page had linked into [#1529](https://github.com/JuliusBrussee/caveman/pull/1529), which is still open; one more outside PR from the month ([#1517](https://github.com/JuliusBrussee/caveman/pull/1517)) did land, which is below the three this list asks for. For cc-switch, #10168 was a wrong example (the maintainer chose a different fix); #10062 replaces it."
   }
  ]
 }
